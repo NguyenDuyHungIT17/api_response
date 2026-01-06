@@ -1,0 +1,6 @@
+@Egov.DBIP.Category_HostAddress = http://localhost:5241
+
+GET {{Egov.DBIP.Category_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

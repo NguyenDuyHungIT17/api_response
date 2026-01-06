@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Egov.DBIP.Domain\Egov.DBIP.Domain.csproj" />
+    <ProjectReference Include="..\Egov.DBIP.Infrastructure\Egov.DBIP.Infrastructure.csproj" />
+    <ProjectReference Include="..\Egov.DBIP.Shared\Egov.DBIP.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
